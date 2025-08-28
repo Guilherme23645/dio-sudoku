@@ -3,7 +3,7 @@ package depaula.sudoku.util;
 public final class BoardTemplate {
     public BoardTemplate() {}
 
-    private final static String BOARD_TEMPLATE =
+    public final static String BOARD_TEMPLATE =
             """
            *************************************************************************************
            *|---0---||---1---||---2---|*|---3---||---4---||---5---|*|---6---||---7---||---8---|*
